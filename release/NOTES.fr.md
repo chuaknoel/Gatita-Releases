@@ -1,12 +1,12 @@
-# Gatita 1.0.0-rc.10
+# Gatita 1.0.0
 
 [한국어](./NOTES.ko.md) | [English](./NOTES.en.md) | [日本語](./NOTES.ja.md) | **Français** | [Deutsch](./NOTES.de.md)
 
 **Version officielle** · Android 8+
 
-[Télécharger l’APK](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0-rc.10/Gatita-1.0.0-rc.10.apk) · [Site web](https://chuaknoel.github.io/Gatita-Releases/)
+[Télécharger l’APK](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0/Gatita-1.0.0.apk) · [Site web](https://chuaknoel.github.io/Gatita-Releases/)
 
-L’APK signé reste inchangé. Si vous utilisez déjà cette version, il est inutile de la réinstaller.
+Si vous utilisez la version précédente publiée sur GitHub, installez le nouvel APK sans désinstaller l’application. Le certificat de signature reste le même.
 
 Tests sur appareil à venir. Sauvegardez vos données avant la mise à jour. L’envoi automatique des erreurs est désactivé. Les données de la version QA restent séparées.
 

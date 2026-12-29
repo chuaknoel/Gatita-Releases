@@ -1,12 +1,12 @@
-# Gatita 1.0.0-rc.10
+# Gatita 1.0.0
 
 [한국어](./NOTES.ko.md) | [English](./NOTES.en.md) | **日本語** | [Français](./NOTES.fr.md) | [Deutsch](./NOTES.de.md)
 
 **正式リリース** · Android 8+
 
-[APK をダウンロード](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0-rc.10/Gatita-1.0.0-rc.10.apk) · [ウェブサイト](https://chuaknoel.github.io/Gatita-Releases/)
+[APK をダウンロード](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0/Gatita-1.0.0.apk) · [ウェブサイト](https://chuaknoel.github.io/Gatita-Releases/)
 
-署名済み APK に変更はありません。同じバージョンをお使いの場合、再インストールは不要です。
+GitHub で配布した前のバージョンをお使いの場合、アプリを削除せずに新しい APK で更新してください。署名証明書は同じです。
 
 実機での検証はこれからです。更新前にバックアップしてください。エラーの自動送信は無効です。 QA 版とデータを共有しません。
 

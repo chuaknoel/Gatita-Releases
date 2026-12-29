@@ -130,7 +130,7 @@ const copy={
 };
 const releaseNotes={
   "ko": [
-    "설치 파일은 그대로 유지했습니다. 이미 같은 버전을 사용 중이라면 다시 설치할 필요가 없습니다.",
+    "기존 GitHub 배포판을 사용 중이라면 앱을 삭제하지 말고 새 APK로 업데이트하세요. 앱 서명은 그대로 유지했습니다.",
     "## 달라진 점",
     "- 저장 실패 후 다시 입력해도 같은 탑승이 두 번 기록되지 않도록 수정했습니다. 파티를 바꾼 직후 취소해도 원래 파티에만 반영합니다.",
     "- 기본 정산 범위에 지난달 미정산 탑승을 포함합니다. 취소한 탑승은 CSV 합계에서 제외합니다.",
@@ -144,7 +144,7 @@ const releaseNotes={
     "앱과 위젯을 번갈아 사용한 뒤 기록을 대조하고, 저장 실패 후 재시도와 복원 취소, 화면 회전 후 입력 내용 유지를 확인합니다."
   ],
   "en": [
-    "The signed APK is unchanged. If you already have this build, you do not need to reinstall it.",
+    "If you installed the previous GitHub build, update it with the new APK without uninstalling the app. The signing certificate is unchanged.",
     "## What changed",
     "- Retrying a failed save no longer creates a duplicate ride. Undoing a ride just after changing groups affects the original group only.",
     "- The default billing period now includes unbilled rides from the previous month. Canceled rides no longer count toward CSV totals.",
@@ -158,7 +158,7 @@ const releaseNotes={
     "Alternating between the app and widget, retrying failed saves, canceling a restore and keeping drafts when rotating the screen."
   ],
   "ja": [
-    "署名済み APK に変更はありません。同じバージョンをお使いの場合、再インストールは不要です。",
+    "GitHub で配布した前のバージョンをお使いの場合、アプリを削除せずに新しい APK で更新してください。署名証明書は同じです。",
     "## 主な変更点",
     "- 保存に失敗して再入力しても、同じ乗車が二重に記録されないようにしました。グループを切り替えた直後に乗車を取り消しても、元のグループだけに反映されます。",
     "- 前月の未精算の乗車も初期の精算対象に含まれます。取り消した乗車の料金はCSVの合計から除外されます。",
@@ -172,7 +172,7 @@ const releaseNotes={
     "アプリとウィジェットの交互操作、保存失敗後の再試行、復元の中止、画面回転後の入力内容の保持を確認します。"
   ],
   "fr": [
-    "L’APK signé reste inchangé. Si vous utilisez déjà cette version, il est inutile de la réinstaller.",
+    "Si vous utilisez la version précédente publiée sur GitHub, installez le nouvel APK sans désinstaller l’application. Le certificat de signature reste le même.",
     "## Nouveautés",
     "- Après un échec d’enregistrement, une nouvelle tentative ne crée plus de trajet en double. Si vous changez de groupe puis annulez un trajet, seul le groupe d’origine est concerné.",
     "- Les trajets du mois précédent qui restent à facturer sont inclus par défaut. Les trajets annulés sont exclus des totaux du fichier CSV.",
@@ -186,7 +186,7 @@ const releaseNotes={
     "Alterner entre l’application et le widget, réessayer après un échec d’enregistrement, annuler une restauration et vérifier la saisie après une rotation de l’écran."
   ],
   "de": [
-    "Die signierte APK ist unverändert. Wer diese Version bereits nutzt, muss sie nicht erneut installieren.",
+    "Wenn du die vorherige GitHub-Version nutzt, installiere die neue APK als Update, ohne die App zu deinstallieren. Das Signaturzertifikat bleibt gleich.",
     "## Änderungen",
     "- Nach einem Speicherfehler führt ein erneuter Versuch zu keinem doppelten Eintrag mehr. Wenn du nach einem Gruppenwechsel eine Fahrt rückgängig machst, ändert sich nur die ursprüngliche Gruppe.",
     "- Die Abrechnung umfasst standardmäßig auch noch nicht abgerechnete Fahrten des Vormonats. Stornierte Fahrten zählen nicht mehr zur CSV-Gesamtsumme.",
