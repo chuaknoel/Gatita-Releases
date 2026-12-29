@@ -2,9 +2,11 @@
 
 [한국어](./NOTES.ko.md) | **English** | [日本語](./NOTES.ja.md) | [Français](./NOTES.fr.md) | [Deutsch](./NOTES.de.md)
 
-**Test pre-release** · Android 8+
+**Official release** · Android 8+
 
 [Download APK](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0-rc.10/Gatita-1.0.0-rc.10.apk) · [Website](https://chuaknoel.github.io/Gatita-Releases/)
+
+The signed APK is unchanged. If you already have this build, you do not need to reinstall it.
 
 Physical device testing is pending. Back up your data before updating. Automatic error reporting is disabled. The QA build stores data separately.
 
@@ -16,16 +18,24 @@ Physical device testing is pending. Back up your data before updating. Automatic
 
 ## Your records and backups
 
-This candidate keeps your ledger on the device. Sign-in and server sync are unavailable. Marking a payment updates the ledger without transferring money. **Restoring a backup replaces the current ledger.** Back up your records in Settings first. Keep the backup password separately. CSV files are unencrypted.
+Gatita keeps your ledger on the device. Sign-in and server sync are unavailable. Marking a payment updates the ledger without transferring money. **Restoring a backup replaces the current ledger.** Back up your records in Settings first. Keep the backup password separately. CSV files are unencrypted.
 
 ## Language and error reporting
 
 The app uses the first supported language in your phone’s preferences and falls back to English if none match. You can select any of the five languages above in the app or switch back to automatic selection.
 
-Error reporting is off by default. With your consent, a configured build automatically sends error categories and counts. The source on GitHub has no reporting destination configured, so it sends no reports.
+This release does not send automatic error reports.
 
 ## Still to test on a phone
 
 Alternating between the app and widget, retrying failed saves, canceling a restore and keeping drafts when rotating the screen.
 
 [About the app](../README.en.md)
+
+## Copyright and credits
+
+© 2026 chuaknoel. All rights reserved.
+
+Third-party artwork and software remain under their respective licenses.
+
+[Third-party notices](../THIRD_PARTY.md)

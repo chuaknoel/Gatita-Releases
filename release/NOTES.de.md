@@ -2,9 +2,11 @@
 
 [한국어](./NOTES.ko.md) | [English](./NOTES.en.md) | [日本語](./NOTES.ja.md) | [Français](./NOTES.fr.md) | **Deutsch**
 
-**Testversion** · Android 8+
+**Offizielle Version** · Android 8+
 
 [APK herunterladen](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0-rc.10/Gatita-1.0.0-rc.10.apk) · [Webseite](https://chuaknoel.github.io/Gatita-Releases/)
+
+Die signierte APK ist unverändert. Wer diese Version bereits nutzt, muss sie nicht erneut installieren.
 
 Gerätetests stehen noch aus. Sichere deine Daten vor dem Update. Die automatische Fehlerübermittlung ist deaktiviert. Die QA-Version speichert Daten getrennt.
 
@@ -22,10 +24,18 @@ Diese Version speichert dein Fahrtenbuch auf dem Gerät. Anmeldung und Serversyn
 
 Die App verwendet die erste unterstützte Sprache in der Sprachliste deines Smartphones. Gibt es keine Übereinstimmung, erscheint die Oberfläche auf Englisch. In der App kannst du eine der fünf oben genannten Sprachen wählen oder zur automatischen Auswahl zurückkehren.
 
-Fehlerberichte sind standardmäßig deaktiviert. Mit deiner Zustimmung sendet eine entsprechend konfigurierte Version automatisch Fehlerarten und deren Häufigkeit. Im Quellcode auf GitHub ist keine Zieladresse hinterlegt. Daher werden keine Berichte gesendet.
+Diese Version sendet keine automatischen Fehlerberichte.
 
 ## Noch auf dem Smartphone zu prüfen
 
 App und Widget abwechselnd verwenden, nach einem Speicherfehler erneut speichern, die Wiederherstellung abbrechen und Eingaben nach dem Drehen des Bildschirms prüfen.
 
 [Über die App](../README.de.md)
+
+## Urheberrecht und Quellen
+
+© 2026 chuaknoel. All rights reserved.
+
+Für Bilder und Software Dritter gelten die jeweiligen Lizenzen.
+
+[Lizenzhinweise zu Drittinhalten](../THIRD_PARTY.md)

@@ -13,10 +13,18 @@ Ein Fahrtenbuch für Fahrgemeinschaften. Fahrer und Mitfahrende können die Kost
 
 2.500 ₩ für die Hinfahrt und 3.000 ₩ für die Rückfahrt ergeben 5.500 ₩. Jede Fahrt behält ihren ursprünglichen Preis. Prüfe vor dem Bestätigen offene Beträge getrennt von neuen Kosten.
 
-## Testversion · 1.0.0-rc.10
+## Offizielle Version · 1.0.0-rc.10
 
 Android 8+  |  [APK herunterladen](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0-rc.10/Gatita-1.0.0-rc.10.apk)  |  [Versionshinweise](./release/NOTES.de.md)  |  [Webseite](https://chuaknoel.github.io/Gatita-Releases/)
 
 Gerätetests stehen noch aus. Sichere deine Daten vor dem Update. Die automatische Fehlerübermittlung ist deaktiviert. Die QA-Version speichert Daten getrennt.
 
 [v1.0.0-rc.10](https://github.com/chuaknoel/Gatita-Releases/releases/tag/v1.0.0-rc.10)  |  [SHA-256](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0-rc.10/SHA256SUMS)
+
+## Urheberrecht und Quellen
+
+© 2026 chuaknoel. All rights reserved.
+
+Für Bilder und Software Dritter gelten die jeweiligen Lizenzen.
+
+[Lizenzhinweise zu Drittinhalten](./THIRD_PARTY.md)

@@ -2,9 +2,11 @@
 
 [한국어](./NOTES.ko.md) | [English](./NOTES.en.md) | [日本語](./NOTES.ja.md) | **Français** | [Deutsch](./NOTES.de.md)
 
-**Préversion de test** · Android 8+
+**Version officielle** · Android 8+
 
 [Télécharger l’APK](https://github.com/chuaknoel/Gatita-Releases/releases/download/v1.0.0-rc.10/Gatita-1.0.0-rc.10.apk) · [Site web](https://chuaknoel.github.io/Gatita-Releases/)
+
+L’APK signé reste inchangé. Si vous utilisez déjà cette version, il est inutile de la réinstaller.
 
 Tests sur appareil à venir. Sauvegardez vos données avant la mise à jour. L’envoi automatique des erreurs est désactivé. Les données de la version QA restent séparées.
 
@@ -22,10 +24,18 @@ Cette version conserve les données sur l’appareil. La connexion à un compte 
 
 L’application choisit la première langue prise en charge dans les préférences du téléphone. À défaut, elle utilise l’anglais. Vous pouvez choisir l’une des cinq langues ci-dessus dans l’application ou rétablir la sélection automatique.
 
-Les rapports d’erreurs sont désactivés par défaut. Dans une version configurée à cet effet, ils transmettent automatiquement les types d’erreurs et leur fréquence avec votre accord. Le code sur GitHub ne contient aucune adresse de destination et n’envoie donc aucun rapport.
+Cette version n’envoie aucun rapport d’erreur automatique.
 
 ## Tests à réaliser sur téléphone
 
 Alterner entre l’application et le widget, réessayer après un échec d’enregistrement, annuler une restauration et vérifier la saisie après une rotation de l’écran.
 
 [Présentation de l’application](../README.fr.md)
+
+## Droits d’auteur et crédits
+
+© 2026 chuaknoel. All rights reserved.
+
+Les illustrations et logiciels tiers restent soumis à leurs licences respectives.
+
+[Licences des tiers](../THIRD_PARTY.md)
